@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epstein Island: DOOM</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container"></div>
+    <div id="hud-overlay"></div>
+    <div id="ui-overlay"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+    <!-- DATA -->
+    <script src="js/data/constants.js?v=2"></script>
+    <script src="js/data/weapons.js?v=2"></script>
+    <script src="js/data/enemies.js?v=2"></script>
+    <script src="js/data/dialogues.js?v=2"></script>
+    <script src="js/data/levels.js?v=2"></script>
+
+    <!-- UTILS -->
+    <script src="js/utils/math.js?v=2"></script>
+    <script src="js/utils/pool.js?v=2"></script>
+
+    <!-- CORE -->
+    <script src="js/core/AssetGenerator.js?v=2"></script>
+    <script src="js/core/Input.js?v=2"></script>
+    <script src="js/core/Physics.js?v=2"></script>
+    <script src="js/core/Renderer.js?v=2"></script>
+
+    <!-- FPS -->
+    <script src="js/fps/FPSCamera.js?v=2"></script>
+    <script src="js/fps/FPSController.js?v=2"></script>
+    <script src="js/fps/Raycaster.js?v=2"></script>
+
+    <!-- WORLD -->
+    <script src="js/world/WallBuilder.js?v=2"></script>
+    <script src="js/world/FloorCeiling.js?v=2"></script>
+    <script src="js/world/Door.js?v=2"></script>
+    <script src="js/world/Pickup.js?v=2"></script>
+    <script src="js/world/ExitTrigger.js?v=2"></script>
+    <script src="js/world/TrapRoom.js?v=2"></script>
+    <script src="js/world/LevelLoader.js?v=2"></script>
+
+    <!-- ENTITIES -->
+    <script src="js/entities/Entity.js?v=2"></script>
+    <script src="js/entities/Billboard.js?v=2"></script>
+    <script src="js/entities/Enemy.js?v=2"></script>
+    <script src="js/entities/EnemyCultist.js?v=2"></script>
+    <script src="js/entities/EnemyGuard.js?v=2"></script>
+    <script src="js/entities/EnemyElite.js?v=2"></script>
+    <script src="js/entities/EnemyBoss.js?v=2"></script>
+    <script src="js/entities/NPC.js?v=2"></script>
+
+    <!-- COMBAT -->
+    <script src="js/combat/WeaponSprite.js?v=2"></script>
+    <script src="js/combat/Shotgun.js?v=2"></script>
+    <script src="js/combat/Fists.js?v=2"></script>
+    <script src="js/combat/WeaponManager.js?v=2"></script>
+    <script src="js/combat/Projectile.js?v=2"></script>
+    <script src="js/combat/GoreSystem.js?v=2"></script>
+
+    <!-- SYSTEMS -->
+    <script src="js/systems/ParticleSystem.js?v=2"></script>
+    <script src="js/systems/SoundManager.js?v=2"></script>
+    <script src="js/systems/EnemyManager.js?v=2"></script>
+    <script src="js/systems/DialogueSystem.js?v=2"></script>
+    <script src="js/systems/Minimap.js?v=2"></script>
+
+    <!-- UI -->
+    <script src="js/ui/HUD.js?v=2"></script>
+    <script src="js/ui/DamageFlash.js?v=2"></script>
+    <script src="js/ui/MainMenu.js?v=2"></script>
+    <script src="js/ui/PauseMenu.js?v=2"></script>
+    <script src="js/ui/IntroScreen.js?v=2"></script>
+    <script src="js/ui/LevelComplete.js?v=2"></script>
+    <script src="js/ui/GameOverScreen.js?v=2"></script>
+    <script src="js/ui/VictoryScreen.js?v=2"></script>
+
+    <!-- GAME + BOOTSTRAP -->
+    <script src="js/core/Game.js?v=2"></script>
+    <script src="js/main.js?v=2"></script>
+</body>
+</html>
